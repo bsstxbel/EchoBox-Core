@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>回声盒</string>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>EchoBox Configuration</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSHandlerRank</key>
+			<string>Owner</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>local.xiaomi.bluetoothremote.configuration</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleExecutable</key>
+	<string>RemoteMic</string>
+	<key>CFBundleIconFile</key>
+	<string>XiaomiRemote</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.xiaomi.bluetoothremote</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>回声盒</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>44</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>按你的按键设置，通过系统事件切换深色与浅色外观。</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>连接小米蓝牙遥控器 2 Pro，接收按键和语音。</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>GPL-3.0-only</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>选择使用 Mac 麦克风时采集语音。</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>UTExportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.data</string>
+			</array>
+			<key>UTTypeDescription</key>
+			<string>EchoBox Configuration</string>
+			<key>UTTypeIdentifier</key>
+			<string>local.xiaomi.bluetoothremote.configuration</string>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>echobox</string>
+				</array>
+				<key>public.mime-type</key>
+				<string>application/x-echobox</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,37 @@
+{
+  "format": "xiaomi-rc003-button-profiles",
+  "version": 1,
+  "profiles": [
+    {
+      "id": "191A8C30-9D35-40C7-91AA-57A7057F2C9B",
+      "name": "网页标签 · Browser Tabs",
+      "applicationIDs": [
+        "com.apple.Safari"
+      ],
+      "bindings": [
+        {
+          "button": "left",
+          "trigger": "singleClick",
+          "configured": {
+            "action": "commandPreviousTab"
+          }
+        },
+        {
+          "button": "right",
+          "trigger": "singleClick",
+          "configured": {
+            "action": "commandNextTab"
+          }
+        },
+        {
+          "button": "menu",
+          "trigger": "singleClick",
+          "configured": {
+            "action": "commandFind"
+          }
+        }
+      ],
+      "holdModes": {}
+    }
+  ]
+}

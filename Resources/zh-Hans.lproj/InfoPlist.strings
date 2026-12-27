@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "回声盒";
+"CFBundleName" = "回声盒";
+"NSAppleEventsUsageDescription" = "按你的按键设置，通过系统事件切换深色与浅色外观。";
+"NSBluetoothAlwaysUsageDescription" = "连接小米蓝牙遥控器 2 Pro，接收按键和语音。";
+"NSMicrophoneUsageDescription" = "选择使用 Mac 麦克风时采集语音。";

@@ -1,0 +1,27 @@
+# SwiftPM, editors and local builds
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+.DS_Store
+/work/
+/builds/
+.private-dependencies/
+.env
+.env.*
+/config/
+*.p12
+*.pfx
+*.keychain*
+*.cer
+*.crt
+*.pem
+*.key
+*.p8
+*.mobileprovision
+*.provisionprofile
+*.zip
+*.app/
+*.rmlog
+*.xcarchive/
+*.dSYM/

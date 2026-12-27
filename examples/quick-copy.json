@@ -1,0 +1,30 @@
+{
+  "format": "xiaomi-rc003-button-profiles",
+  "version": 1,
+  "profiles": [
+    {
+      "id": "BC9BA09B-C2F9-45FD-961E-C85B252A05CA",
+      "name": "确认与复制 · Confirm & Copy",
+      "applicationIDs": [],
+      "bindings": [
+        {
+          "button": "ok",
+          "trigger": "singleClick",
+          "configured": {
+            "action": "returnKey"
+          }
+        },
+        {
+          "button": "ok",
+          "trigger": "longPress",
+          "configured": {
+            "action": "commandCopy"
+          }
+        }
+      ],
+      "holdModes": {
+        "ok": "once"
+      }
+    }
+  ]
+}

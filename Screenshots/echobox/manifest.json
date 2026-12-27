@@ -1,0 +1,71 @@
+{
+  "batch": "echobox-build44",
+  "date": "2026-12-27",
+  "purpose": "EchoBox bilingual documentation. The app icon and six running views use demo data.",
+  "storage": "GitHub · bsstxbel/EchoBox · Screenshots/echobox",
+  "items": [
+    {
+      "file": "app-icon.png",
+      "format": "PNG",
+      "width": 256,
+      "height": 256,
+      "bytes": 38829,
+      "sha256": "01414caa72e5a6b290d1bb1e1eacfbde01d209f876b8e2353602e9bf68221f41",
+      "url": "https://github.com/bsstxbel/EchoBox/blob/main/Screenshots/echobox/app-icon.png"
+    },
+    {
+      "file": "buttons-en.png",
+      "format": "PNG",
+      "width": 2134,
+      "height": 1464,
+      "bytes": 709822,
+      "sha256": "f0f9dccb7bb73d711a9a87e83d240eaa4be7afc5bfb1d457ad4d96730a7dc3ba",
+      "url": "https://github.com/bsstxbel/EchoBox/blob/main/Screenshots/echobox/buttons-en.png"
+    },
+    {
+      "file": "buttons-zh-Hans.png",
+      "format": "PNG",
+      "width": 2134,
+      "height": 1464,
+      "bytes": 699662,
+      "sha256": "b34b290708d633b5b829e4baeb8733649e88279b5caa9b54680422cc4ec7e5fd",
+      "url": "https://github.com/bsstxbel/EchoBox/blob/main/Screenshots/echobox/buttons-zh-Hans.png"
+    },
+    {
+      "file": "voice-en.png",
+      "format": "PNG",
+      "width": 2134,
+      "height": 1464,
+      "bytes": 535766,
+      "sha256": "e7e6228c161b59d0602d21a8045c5153567dad1d3b4c5db9cb1d9dde589b5def",
+      "url": "https://github.com/bsstxbel/EchoBox/blob/main/Screenshots/echobox/voice-en.png"
+    },
+    {
+      "file": "voice-zh-Hans.png",
+      "format": "PNG",
+      "width": 2134,
+      "height": 1464,
+      "bytes": 538146,
+      "sha256": "062ee5286323efa5177649ccfbf9b4bbcf6b78d605ec486ca1a944b370c45b41",
+      "url": "https://github.com/bsstxbel/EchoBox/blob/main/Screenshots/echobox/voice-zh-Hans.png"
+    },
+    {
+      "file": "focus-en.png",
+      "format": "PNG",
+      "width": 2134,
+      "height": 1464,
+      "bytes": 276564,
+      "sha256": "a5ed1679f2ddf4ff7bf0a27a37eb31db371d36d41e0e6515b2fd79c6baf358f6",
+      "url": "https://github.com/bsstxbel/EchoBox/blob/main/Screenshots/echobox/focus-en.png"
+    },
+    {
+      "file": "focus-zh-Hans.png",
+      "format": "PNG",
+      "width": 2134,
+      "height": 1464,
+      "bytes": 289520,
+      "sha256": "660a99522096af8e32c9b4d1a64d517a26e2971e547afcdd03a4b9f5617c0d68",
+      "url": "https://github.com/bsstxbel/EchoBox/blob/main/Screenshots/echobox/focus-zh-Hans.png"
+    }
+  ]
+}

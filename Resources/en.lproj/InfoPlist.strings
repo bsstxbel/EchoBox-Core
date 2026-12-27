@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "EchoBox";
+"CFBundleName" = "EchoBox";
+"NSAppleEventsUsageDescription" = "Use System Events to switch appearance when requested.";
+"NSBluetoothAlwaysUsageDescription" = "Connect to the Xiaomi Bluetooth Remote 2 Pro to receive button presses and audio.";
+"NSMicrophoneUsageDescription" = "Capture your voice when you select the Mac microphone.";

@@ -1,0 +1,47 @@
+{
+  "format": "xiaomi-rc003-button-profiles",
+  "version": 1,
+  "profiles": [
+    {
+      "id": "9B7B1B81-734A-4E19-81B9-13A669AA1689",
+      "name": "预览翻页 · Reading",
+      "applicationIDs": [
+        "com.apple.Preview"
+      ],
+      "bindings": [
+        {
+          "button": "up",
+          "trigger": "singleClick",
+          "configured": {
+            "action": "pageUp"
+          }
+        },
+        {
+          "button": "down",
+          "trigger": "singleClick",
+          "configured": {
+            "action": "pageDown"
+          }
+        },
+        {
+          "button": "up",
+          "trigger": "longPress",
+          "configured": {
+            "action": "scrollToTop"
+          }
+        },
+        {
+          "button": "down",
+          "trigger": "longPress",
+          "configured": {
+            "action": "scrollToBottom"
+          }
+        }
+      ],
+      "holdModes": {
+        "up": "once",
+        "down": "once"
+      }
+    }
+  ]
+}
